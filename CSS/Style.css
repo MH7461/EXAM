@@ -1,0 +1,385 @@
+.mynav-menu {
+  margin-left: 40%;
+}
+.logo {
+  margin-left: 10%;
+}
+.my-nav {
+  height: 15vh;
+}
+.nav-item {
+  transition: all 1s;
+}
+.nav-link:hover {
+  color: blueviolet;
+}
+.nav-item {
+  position: relative;
+}
+.nav-item::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: blueviolet;
+  transform: scaleX(0);
+  transform-origin: bottom left;
+  transition: transform 0.3s ease-out;
+}
+.nav-item:hover::after {
+  transform: scaleX(1);
+}
+.drop {
+  left: 50% !important;
+  transform: translateX(-50%);
+  width: 75vw;
+  position: fixed;
+  top: 0;
+}
+img {
+  max-width: 100%;
+}
+.f-prop {
+  height: 50vh;
+}
+.city-name {
+  position: absolute;
+  bottom: 18%;
+  background-color: blueviolet;
+  left: 12%;
+  width: 76%;
+  height: 65%;
+  opacity: 75%;
+}
+.city-name:hover {
+  background-color: rgb(63, 27, 97);
+}
+.city-name span,
+p {
+  position: relative;
+  top: 40%;
+}
+.res {
+  border: 3px solid lightslategrey;
+  box-shadow: 1px 1px 1px 1px lightslategrey;
+  height: 20vh;
+  width: 30vh;
+  border-radius: 15%;
+}
+.res-2 {
+  background-color: rgb(147, 116, 176);
+  border-radius: 50%;
+}
+.res-2 i {
+  position: relative;
+  left: 30%;
+  top: 10%;
+}
+::selection {
+  background-color: blueviolet;
+  color: aliceblue;
+}
+.premium-title {
+  border: 2px solid lightslategrey;
+  border-radius: 20px;
+  padding: 5px;
+  color: blueviolet;
+}
+.premium {
+  height: 100vh;
+}
+.line {
+  width: 80px;
+  height: 1px;
+  background: #6c63ff;
+  display: inline-block;
+  border-radius: 90%;
+}
+.f-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-top: 10px;
+  background: linear-gradient(to right, #0404ff, #fb3908);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.descrip {
+  font-size: 18px;
+  color: #666;
+  max-width: 600px;
+  margin: 20px auto 0;
+}
+.property-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.property-card img:hover {
+  transform: translateY(-10px);
+}
+
+.img-box {
+  position: relative;
+}
+
+.img-box img {
+  height: 220px;
+  object-fit: cover;
+}
+.heart {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #fff;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #fff;
+  width: auto !important;
+}
+
+.featured {
+  background: #6c63ff;
+}
+.new {
+  background: #28a745;
+}
+.drop {
+  background: #ee6916;
+}
+.photos {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.price {
+  color: #7e16d9;
+  font-weight: bold;
+}
+
+.details {
+  color: #777;
+  font-size: 14px;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.location {
+  color: #999;
+  font-size: 14px;
+}
+.btn-purple {
+  background: #d0c3ef;
+  color: blueviolet;
+  border-radius: 20px;
+  padding: 5px 15px;
+}
+
+.btn-purple:hover {
+  background: #574fd6;
+}
+
+.btn-gradient {
+  background: linear-gradient(to right, #6c63ff, #9f7aea);
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+}
+.sevices-section {
+  height: 100vh;
+}
+.service-navbar {
+  margin-left: 30%;
+}
+.service-navbar .nav-tabs .nav-link {
+  color: black;
+}
+.service-navbar .nav-tabs .nav-link:hover {
+  color: blueviolet;
+  text-decoration: underline;
+  background-color: #d4c4f4;
+}
+.analysis {
+  border-radius: 5%;
+  box-shadow: 1px 1px 1px 1px lightslategrey;
+  position: relative;
+  bottom: 10%;
+  z-index: 1000;
+  background-color: azure;
+}
+.analysis h3 {
+  color: #7e16d9;
+}
+.analysis-2 {
+  border-radius: 5%;
+  box-shadow: 1px 1px 1px 1px lightslategrey;
+  position: relative;
+  bottom: 10%;
+  z-index: 1000;
+  background-color: azure;
+  left: 60%;
+}
+.Test-section {
+  height: 90vh;
+  background-color: #7e16d9;
+}
+.testimonial-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 800px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.stars span {
+  color: #333;
+  margin-left: 10px;
+}
+
+.testimonial-text {
+  color: #555;
+  line-height: 1.7;
+}
+
+.user-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.carousel-indicators {
+  position: absolute;
+  top: 100%;
+}
+.carousel-indicators button {
+  height: 30px !important;
+  border-radius: 50%;
+}
+.FAQ-section {
+  height: 150vh;
+}
+.f-button {
+  box-shadow: 1px 1px 1px lightslategrey;
+}
+.contact-section {
+  height: 70vh;
+}
+.circle {
+  width: 15%;
+  height: 45%;
+  border: 2px solid rgb(129, 27, 246);
+  position: absolute;
+  top: 50%;
+}
+.con-icon {
+  background-color: #7e16d9;
+  height: 50px;
+  width: 70px;
+  border-radius: 10%;
+  padding: 20px;
+}
+.con-card {
+  border: 1px solid silver;
+  border-radius: 5%;
+  transition: all 0.7s;
+}
+.con-card:hover {
+  transform: translate(-3px);
+  border-color: #7e16d9;
+}
+.con-card-1 {
+  border: 1px solid silver;
+  border-radius: 5%;
+  transition: all 0.7s;
+}
+.con-card-1:hover {
+  transform: translate(-3px);
+  border-color: #3d16d9;
+}
+.con-card-2 {
+  border: 1px solid silver;
+  border-radius: 5%;
+  transition: all 0.7s;
+}
+.con-card-2:hover {
+  transform: translate(-3px);
+  border-color: #bf16d9;
+}
+.con-card-3 {
+  border: 1px solid silver;
+  border-radius: 5%;
+  transition: all 0.7s;
+}
+.con-card-3:hover {
+  transform: translate(-3px);
+  border-color: #167ed9;
+}
+.icon {
+  font-size: 20px;
+  color: #6c63ff;
+  margin-right: 15px;
+  margin-top: 5px;
+}
+
+.connect-box {
+  background-color: #7e16d9;
+  border-radius: 20px;
+}
+
+.social-icon {
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  justify-content: center;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #a8a4e0;
+}
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+}
+.btn-gradient {
+  background: linear-gradient(to right, #6c63ff, #9f7aea);
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: none;
+}
+.the-end {
+  background-color: #7e16d9;
+  height: 30vh;
+  margin-top: 50%;
+}
